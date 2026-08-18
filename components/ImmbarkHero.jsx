@@ -1,5 +1,6 @@
 import React, { useMemo } from "react";
 import { ArrowRight, Menu, ShieldCheck, Plane, Globe } from "lucide-react";
+import Image from "next/image";
 
 // Brand palette — unchanged from the original site (pixel-sampled).
 // Only these two hues are used anywhere in this component.
@@ -424,10 +425,7 @@ export default function ImmbarkHero() {
                 minHeight: 380,
               }}
             >
-              <img
-                src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=900&q=80&auto=format&fit=crop"
-                alt="Attorney reviewing an application on a tablet"
-                className="imb-anim-ken"
+              <Image
                 style={{
                   width: "100%",
                   height: "100%",
@@ -435,6 +433,11 @@ export default function ImmbarkHero() {
                   position: "absolute",
                   inset: 0,
                 }}
+                className="imb-anim-ken"
+                src="/picture.avif"
+                alt="Attorney reviewing an application on a tablet"
+                width={900}
+                height={80}
               />
               <div
                 className="imb-anim-tag imb-mono"
